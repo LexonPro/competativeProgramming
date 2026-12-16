@@ -3,12 +3,6 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START269D/problems/COMEBACKS
-// Solved on: 2026-12-16T15:29:13.552Z
+// Solved on: 2026-12-16T15:49:48.573Z
 
-#include <bits/stdc++.h>
-using namespace std;
-
-int main() {
-	// your code goes here
-
-}
+// source not captured automatically - open the solution page and copy it manually
