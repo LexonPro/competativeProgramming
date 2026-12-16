@@ -3,6 +3,6 @@
 // Language: ​​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START269D/problems/FIVESETS
-// Solved on: 2026-12-16T15:20:44.144Z
+// Solved on: 2026-12-16T15:51:50.252Z
 
 # cook your dish here
