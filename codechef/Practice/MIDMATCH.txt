@@ -1,0 +1,8 @@
+// Problem: MIDMATCH
+// Platform: codechef
+// Language: ​​
+// Verdict: Accepted
+// URL: https://www.codechef.com/DSAMONDAY034/problems/MIDMATCH
+// Solved on: 2026-12-21T14:46:41.516Z
+
+# cook your dish here
