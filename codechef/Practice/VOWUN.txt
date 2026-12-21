@@ -1,0 +1,8 @@
+// Problem: VOWUN
+// Platform: codechef
+// Language: ​​
+// Verdict: Accepted
+// URL: https://www.codechef.com/DSAMONDAY034/problems/VOWUN
+// Solved on: 2026-12-21T14:13:45.973Z
+
+# cook your dish here
