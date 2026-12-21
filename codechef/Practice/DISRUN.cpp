@@ -3,12 +3,6 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/DSAMONDAY034/problems/DISRUN
-// Solved on: 2026-12-21T14:04:23.457Z
+// Solved on: 2026-12-21T14:13:21.293Z
 
-#include <bits/stdc++.h>
-using namespace std;
-
-int main() {
-	// your code goes here
-
-}
+// source not captured automatically - open the solution page and copy it manually
