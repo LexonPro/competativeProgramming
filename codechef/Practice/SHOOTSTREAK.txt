@@ -1,0 +1,8 @@
+// Problem: SHOOTSTREAK
+// Platform: codechef
+// Language: ​​
+// Verdict: Accepted
+// URL: https://www.codechef.com/START270D/problems/SHOOTSTREAK
+// Solved on: 2026-12-23T15:37:01.551Z
+
+# cook your dish here
